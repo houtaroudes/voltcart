@@ -7,6 +7,7 @@ A tech and gadgets e-commerce storefront with a live deal zone, quick-view produ
 ```bash
 npm install
 npm run dev        # http://localhost:5300 (its own slot: pixcodes is on 5310, starter-kit on 5320)
+npm run lint       # oxlint
 npm test           # node:test, no extra dependencies
 ```
 
@@ -18,7 +19,7 @@ To use Supabase:
 
 1. Copy `.env.example` to `.env.local`
 2. Fill `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` from Supabase, Project Settings, API
-3. Apply `supabase/migrations/0001_voltcart_init.sql` (schema + seed of ~30 products, categories and deals)
+3. Apply the migrations in `supabase/migrations/` in order: `0001_voltcart_init.sql` for the schema and a seed of ~30 products, categories and deals, then `0002_voltcart_deal_category.sql` for the category each deal links to
 
 ## Features
 
